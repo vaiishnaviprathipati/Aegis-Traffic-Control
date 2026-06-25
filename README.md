@@ -1,20 +1,55 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Aegis Traffic Control
 
-# Run and deploy your AI Studio app
+## Overview
 
-This contains everything you need to run your app locally.
+Aegis Traffic Control is a smart traffic management system designed to optimize traffic flow and reduce congestion using real-time traffic analysis. The system monitors vehicle density and dynamically adjusts traffic signal timings to improve road efficiency.
 
-View your app in AI Studio: https://ai.studio/apps/6bcb461b-39eb-47ce-be23-73f0adcf07c2
+## Features
 
-## Run Locally
+* Real-time traffic monitoring
+* Vehicle density analysis
+* Dynamic traffic signal control
+* Congestion detection
+* Traffic analytics dashboard
+* Smart city integration support
 
-**Prerequisites:**  Node.js
+## Problem Statement
 
+Traditional traffic signals operate on fixed timings regardless of traffic conditions, leading to congestion and increased waiting times.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Solution
+
+Aegis Traffic Control analyzes traffic conditions and automatically adjusts signal timings based on vehicle density, improving traffic flow and reducing congestion.
+
+## Technologies Used
+
+* Python
+* SQL / MySQL
+* Pandas
+* NumPy
+* HTML
+* CSS
+* JavaScript
+* Flask (if applicable)
+
+## Project Structure
+
+traffic-control/
+│
+├── data/
+├── database/
+├── src/
+├── dashboard/
+├── reports/
+├── README.md
+
+## Future Enhancements
+
+* AI-based traffic prediction
+* Emergency vehicle prioritization
+* Live camera integration
+* Smart city dashboard
+
+## Author
+
+Vaishnavi Prathipati
